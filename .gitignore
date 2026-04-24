@@ -1,0 +1,7 @@
+node_modules/
+uploads/
+preserved_messages.json
+tunnel_out.log
+tunnel_err.log
+cloudflared.exe
+*.log
